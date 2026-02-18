@@ -1,0 +1,47 @@
+{
+  "packageId": "com.elishamapopuli.app",
+  "name": "EliShama Populi",
+  "launcherName": "EliShama",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#082f49",
+  "navigationColor": "#082f49",
+  "navigationColorDark": "#082f49",
+  "navigationDividerColor": "#082f49",
+  "navigationDividerColorDark": "#082f49",
+  "backgroundColor": "#082f49",
+  "startUrl": "/",
+  "iconUrl": "https://raw.githubusercontent.com/Carlosrestrepo96/elishama-populi/master/public/pwa-512x512.png",
+  "maskableIconUrl": "https://raw.githubusercontent.com/Carlosrestrepo96/elishama-populi/master/public/pwa-512x512.png",
+  "monochromeIconUrl": "https://raw.githubusercontent.com/Carlosrestrepo96/elishama-populi/master/public/pwa-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "appVersion": "2.0.0",
+  "appVersionCode": 2,
+  "signingKey": {
+    "path": "./elishama.keystore",
+    "alias": "elishama_alias"
+  },
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://elishama-populi.netlify.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "enableNotifications": false,
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "host": "elishama-populi.netlify.app",
+  "imageShortcutIcon": true,
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [
+    2
+  ]
+}
